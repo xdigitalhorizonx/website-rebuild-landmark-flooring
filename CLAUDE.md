@@ -250,7 +250,7 @@ Re-check this whenever you add a two-column layout or a wide table.
 - **Brand:** blue `#0074D4` (`--blue`), pale `#E6F4FF`; warm amber AA-token system
   `--accent-text:#965012` (text on cream), `--accent-on-dark:#EDB068` (on photos),
   `--accent-fill:#8A4A0E` (fills). Surfaces: cream `#FBF6EF` / `#F4ECE0`; ink `#1C2530`.
-- **Font:** Outfit (400–800), loaded from Google Fonts. Global film-grain `body::before`.
+- **Font:** Outfit (400–800), self-hosted (see "Assets, fonts, icons & headers"; never Google Fonts). Global film-grain `body::before`.
 - **Layout:** `.container` (max 1200px); numbered banded sections (`.band-cream` / `band-cream2`
   / `band-pale` / `band-blue`) with oversized `.sec-num` + `.eyebrow` + `.section-head`.
 - **Reusable components (reuse, don't reinvent):** `.btn`(`-primary`/`-amber`/`-ghost`/`-outline`),
@@ -302,7 +302,7 @@ Re-check this whenever you add a two-column layout or a wide table.
   the same rule (link a money page + /free-estimate/).
 - The real Map-Pack lever is **off-site** (Google Business Profile + reviews + citations) — flag to client.
 
-## Key docs
+## Key docs (ARCHIVED 2026-11-30 — historical reference only; CLAUDE.md wins on every conflict)
 - `docs/seo/PAGE-PLAN.md` — all 41 pages: slugs, keywords, title/meta/H1, section outlines, schema, links, build order.
 - `docs/seo/KEYWORD-MAP.md` — search terms → target page.
 - `docs/seo/SEO-DECISIONS.md` — adversarial-verification verdicts, competitor snapshot, schema strategy, all sources.

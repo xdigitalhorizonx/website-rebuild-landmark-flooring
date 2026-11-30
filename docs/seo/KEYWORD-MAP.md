@@ -1,3 +1,5 @@
+> **ARCHIVED 2026-11-30 — historical reference only; do not follow.** Parts of this file contradict `CLAUDE.md` (e.g. "in-house" installer wording, the removed flooring visualizer, FAQPage schema, Google Fonts, held cities). `CLAUDE.md` wins on every conflict.
+
 # Landmark Flooring — Keyword Map
 
 > The most common search terms people use to find flooring stores/installers, mapped to the page that should target each. Priorities are based on **intent + SERP-capturability**, not assumed volume (see decisions). Do not treat any volume figure as exact.

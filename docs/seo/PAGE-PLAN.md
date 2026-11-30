@@ -1,3 +1,5 @@
+> **ARCHIVED 2026-11-30 — historical reference only; do not follow.** Parts of this file contradict `CLAUDE.md` (e.g. "in-house" installer wording, the removed flooring visualizer, FAQPage schema, Google Fonts, held cities). `CLAUDE.md` wins on every conflict.
+
 # Landmark Flooring — SEO Page Plan
 
 > Build-ready architecture to make **landmarkflooringusa.com** rank for the most common flooring-store / installer searches across Carson City & Northern Nevada.

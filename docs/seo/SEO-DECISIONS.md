@@ -1,3 +1,5 @@
+> **ARCHIVED 2026-11-30 — historical reference only; do not follow.** Parts of this file contradict `CLAUDE.md` (e.g. "in-house" installer wording, the removed flooring visualizer, FAQPage schema, Google Fonts, held cities). `CLAUDE.md` wins on every conflict.
+
 # Landmark Flooring — SEO Decisions & Sources
 
 > Verified positions taken during the page-plan research. Each was adversarially fact-checked against current Google guidance before being baked into the plan.
