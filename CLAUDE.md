@@ -293,10 +293,14 @@ Re-check this whenever you add a two-column layout or a wide table.
   showroom can't proximity-rank in Reno/Sparks/Tahoe Maps. Each city page must earn unique local
   value (neighborhoods, climate, honest "serving X from our Carson City showroom" framing).
   **Built city pages:** Carson City, Reno, Sparks, **Minden+Gardnerville** (one combined page,
-  `/service-area/minden-gardnerville/`), **Dayton**. **Lake Tahoe, Virginia City & Fallon stay
-  UNBUILT/UNLINKED until real local proof exists** — the client explicitly HELD Lake Tahoe on
-  2026-07-01 pending a real Tahoe project (organic-only play; a single Carson City showroom can't
-  proximity-rank the Tahoe Map Pack). Avoid an 8-city footer cross-link block (doorway scaffolding).
+  `/service-area/minden-gardnerville/`), **Dayton**, and — since 2026-12-14 (client lifted the hold,
+  LF-7) — **Lake Tahoe** (`/service-area/lake-tahoe/`, **Nevada side only**: Incline Village, Zephyr
+  Cove, Stateline; no California work), **Virginia City** (all neighborhoods) and **Fallon** (all
+  neighborhoods). Client facts: estimates work the same as everywhere (free, in-home); very small
+  projects may carry a trip charge, rarely. No real local project photos yet — the three pages use
+  illustrative photos with a TODO; swap in real ones when supplied. Organic-only play (a single
+  Carson City showroom can't proximity-rank the Tahoe Map Pack). Avoid an 8-city footer cross-link
+  block (doorway scaffolding).
 - **Guides** are top-of-funnel + AI-citation/assist, NOT a money-page ranking lever; each must link
   to its money page + /free-estimate/. Sequence them after money pages. Blog posts follow
   the same rule (link a money page + /free-estimate/).

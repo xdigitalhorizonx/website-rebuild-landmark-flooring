@@ -124,12 +124,12 @@
     },
     {
       "source": "/flooring-in-lake-tahoe",
-      "destination": "/service-area/",
+      "destination": "/service-area/lake-tahoe/",
       "permanent": true
     },
     {
       "source": "/flooring-in-lake-tahoe/",
-      "destination": "/service-area/",
+      "destination": "/service-area/lake-tahoe/",
       "permanent": true
     },
     {
@@ -294,12 +294,12 @@
     },
     {
       "source": "/flooring-installations-in-virginia-city-nv",
-      "destination": "/service-area/",
+      "destination": "/service-area/virginia-city/",
       "permanent": true
     },
     {
       "source": "/flooring-installations-in-virginia-city-nv/",
-      "destination": "/service-area/",
+      "destination": "/service-area/virginia-city/",
       "permanent": true
     },
     {
